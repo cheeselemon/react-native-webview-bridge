@@ -1,3 +1,5 @@
+
+
 # react-native-webview-bridge
 
 A messaging bridge for React-App and React-Native-WebView.
@@ -27,7 +29,7 @@ A messaging bridge for React-App and React-Native-WebView.
 
 react-native-webview-bridge provides effective communication between React and React Native App using react-native-webview. It acts like a message broker and enables message exchange, making applications more interactive and dynamic.
 
-You don't need to implment yourself such as event listener setup, message handling and posting across different application components, react-native-webview-bridge will do it for you.
+You don't need to implement yourself such as event listener setup, message handling and posting across different application components, react-native-webview-bridge will do it for you.
 
 ---
 
